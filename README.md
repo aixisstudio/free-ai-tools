@@ -66,7 +66,7 @@ Free AI tools for everyday work — writing, image, audio, automation
 Free tiers get rate-limited or sunset; self-hosting has hardware cost. The genuinely free path = local quantized models.
 
 ---
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Snitch](https://github.com/aixisstudio/Snitch), the open-source application firewall.
+Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
 
 ## License
 
