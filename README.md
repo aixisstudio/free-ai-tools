@@ -68,6 +68,7 @@ This section has 8 entries. Each one separates the free allowance from the catch
   credits. Upgrade if you need Claude Code, long working sessions or
   much higher weekly throughput.
 - **Privacy and rights note:** Consumer users can control whether their
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
   data is used for training. Review the setting rather than inferring it
   from paid status alone.
 
